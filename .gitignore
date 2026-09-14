@@ -1,0 +1,30 @@
+# Build output and local tooling
+/build*/
+/dist/
+.cache/
+.venv/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.pdb
+*.ilk
+*.res
+*.dSYM/
+
+# Runtime data and exports
+/data/
+/exports/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Local recovery copies (never publish)
+/.backups/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

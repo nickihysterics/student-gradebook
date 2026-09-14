@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="575" viewBox="0 0 1080 575">
+<title>CPP Gradebook: средние баллы и пересдачи</title>
+<desc>Фрагмент реального вывода --demo на вымышленных данных.</desc>
+<rect width="1080" height="575" rx="18" fill="#101e21"/>
+<path d="M18 0H1062Q1080 0 1080 18V54H0V18Q0 0 18 0" fill="#1d3034"/>
+<circle cx="28" cy="27" r="6" fill="#e18079"/><circle cx="49" cy="27" r="6" fill="#ddba70"/><circle cx="70" cy="27" r="6" fill="#8bddae"/>
+<text x="540" y="33" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="14" fill="#b2c5c7">CPP GRADEBOOK / DEMO</text>
+<text x="30" y="95" font-family="Menlo,Consolas,monospace" font-size="18" fill="#8eedba">$ ./cpp-gradebook --demo</text>
+<text x="30" y="140" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#8eedba">Средние по студентам (все оценки по предметам):</text>
+<text x="30" y="165" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#657e84">+------+------------------------------+----------------------+--------------+</text>
+<text x="30" y="190" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#e5efed">|   ID | ФИО                          | Группа               |      Ср.балл |</text>
+<text x="30" y="215" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#657e84">+------+------------------------------+----------------------+--------------+</text>
+<text x="30" y="240" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#e5efed">|    1 | Анна Смирнова                | ИС-21                |         4.17 |</text>
+<text x="30" y="265" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#e5efed">|    2 | Иван Петров                  | ИС-21                |         2.50 |</text>
+<text x="30" y="290" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#e5efed">|    3 | Мария Орлова                 | ПИ-22                |         4.67 |</text>
+<text x="30" y="315" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#e5efed">|    4 | Алексей Соколов              | Без группы           |          нет |</text>
+<text x="30" y="340" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#657e84">+------+------------------------------+----------------------+--------------+</text>
+<text x="30" y="365" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#8eedba">Общий средний балл: 3.78</text>
+<text x="30" y="390" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#e5efed"></text>
+<text x="30" y="415" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#8eedba">Пересдачи (последняя оценка &lt; 3):</text>
+<text x="30" y="440" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#657e84">+------------------------------+------------------------------+------------+</text>
+<text x="30" y="465" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#e5efed">| Студент                      | Предмет                      |     Оценка |</text>
+<text x="30" y="490" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#657e84">+------------------------------+------------------------------+------------+</text>
+<text x="30" y="515" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#e5efed">| Иван Петров                  | Программирование             |          2 |</text>
+<text x="30" y="540" xml:space="preserve" font-family="Menlo,Consolas,monospace" font-size="18" fill="#657e84">+------------------------------+------------------------------+------------+</text>
+</svg>

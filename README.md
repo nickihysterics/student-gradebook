@@ -28,6 +28,8 @@
 ![Platforms](https://img.shields.io/badge/Windows_·_Linux_·_macOS-06784f?style=flat-square)
 [![Build and test](https://github.com/nickihysterics/Student-GradeBook/actions/workflows/ci.yml/badge.svg)](https://github.com/nickihysterics/Student-GradeBook/actions/workflows/ci.yml)
 
+<p align="center"><a href="docs/architecture.md#фильтр-по-среднему-баллу">Фильтр по среднему баллу · схема и проверка</a></p>
+
 ## О проекте
 
 Student GradeBook — локальное консольное приложение для ведения групп, студентов,

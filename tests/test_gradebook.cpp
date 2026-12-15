@@ -48,6 +48,9 @@ int main() {
     require(!parse_double("nan", real) && real == 42, "reject NaN without modifying output");
     require(!parse_double("inf", real), "reject infinity");
     require(parse_double("3.75", real) && real == 3.75, "parse decimal");
+    require(parse_double("4,25", real) && real == 4.25, "Russian decimal separator");
+    require(!parse_double("4,2.5", real) && real == 4.25, "reject mixed separators");
+    require(!parse_double("0x1p2", real), "reject hexadecimal average");
     require(trim(" \t Анна \r\n") == "Анна", "trim whitespace");
     require(fold_search_case("АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ ABC") ==
                 "абвгдеёжзийклмнопрстуфхцчшщъыьэюя abc",

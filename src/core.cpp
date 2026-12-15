@@ -65,15 +65,22 @@ bool parse_int(const std::string& text, int& value) {
 }
 
 bool parse_double(const std::string& text, double& value) {
+  if (text.find_first_not_of("+-0123456789.,eE") != std::string::npos) {
+    return false;
+  }
+  std::string normalized = text;
+  std::replace(normalized.begin(), normalized.end(), ',', '.');
   try {
     size_t pos = 0;
-    double parsed = std::stod(text, &pos);
+    double parsed = std::stod(normalized, &pos);
     if (pos != text.size() || !std::isfinite(parsed)) {
       return false;
     }
     value = parsed;
     return true;
-  } catch (const std::exception&) {
+  } catch (const std::invalid_argument&) {
+    return false;
+  } catch (const std::out_of_range&) {
     return false;
   }
 }

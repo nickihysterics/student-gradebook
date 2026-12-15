@@ -25,7 +25,7 @@ int run(int argc, char** argv) {
     std::string arg = argv[i];
     if (arg == "--help" || arg == "-h") {
       std::cout
-          << "CPP Gradebook 1.1.0 — учебный электронный журнал\n"
+          << "CPP Gradebook 1.1.1 — учебный электронный журнал\n"
              "Usage: cpp-gradebook [--demo | --seed-demo] [--data-dir PATH] [--export-dir PATH]\n"
              "  --demo        Показать отчёты на вымышленных данных без записи файлов\n"
              "  --seed-demo   Заполнить пустой журнал демонстрационными данными и выйти\n"
@@ -34,7 +34,7 @@ int run(int argc, char** argv) {
              "  --version     Версия приложения\n";
       return 0;
     } else if (arg == "--version") {
-      std::cout << "cpp-gradebook 1.1.0\n";
+      std::cout << "cpp-gradebook 1.1.1\n";
       return 0;
     } else if (arg == "--demo")
       demo = true;

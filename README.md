@@ -19,14 +19,14 @@
   <a href="docs/demo.md">Демонстрация</a> ·
   <a href="docs/architecture.md">Архитектура</a> ·
   <a href="docs/testing.md">Проверки</a> ·
-  <a href="https://github.com/nickihysterics/Student-GradeBook/releases/latest">Скачать релиз</a>
+  <a href="https://github.com/nickihysterics/student-gradebook/releases/latest">Скачать релиз</a>
 </p>
 
 ![C++](https://img.shields.io/badge/C++-17-06784f?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-3.46.1-06784f?style=flat-square&logo=sqlite&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-3.20+-06784f?style=flat-square&logo=cmake&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Windows_·_Linux_·_macOS-06784f?style=flat-square)
-[![Build and test](https://github.com/nickihysterics/Student-GradeBook/actions/workflows/ci.yml/badge.svg)](https://github.com/nickihysterics/Student-GradeBook/actions/workflows/ci.yml)
+[![Build and test](https://github.com/nickihysterics/student-gradebook/actions/workflows/ci.yml/badge.svg)](https://github.com/nickihysterics/student-gradebook/actions/workflows/ci.yml)
 
 <p align="center"><a href="docs/architecture.md#фильтр-по-среднему-баллу">Фильтр по среднему баллу · схема и проверка</a></p>
 
@@ -77,7 +77,7 @@ Student GradeBook — локальное консольное приложени
 
 ### Готовое приложение
 
-1. Скачайте архив своей ОС из [Releases](https://github.com/nickihysterics/Student-GradeBook/releases/latest).
+1. Скачайте архив своей ОС из [Releases](https://github.com/nickihysterics/student-gradebook/releases/latest).
 2. Распакуйте его в папку с правом записи и откройте там терминал.
 3. Запустите демонстрацию:
 
@@ -104,8 +104,8 @@ SQLite уже включён в репозиторий. На Windows подде�
 Apple Clang из Command Line Tools; на Linux — GCC или Clang.
 
 ```bash
-git clone https://github.com/nickihysterics/Student-GradeBook.git
-cd Student-GradeBook
+git clone https://github.com/nickihysterics/student-gradebook.git
+cd student-gradebook
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release --parallel
 ctest --test-dir build -C Release --output-on-failure
